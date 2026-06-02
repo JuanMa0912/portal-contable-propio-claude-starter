@@ -1,0 +1,36 @@
+# Catálogo base preliminar. Validar con contadora antes de producción.
+activos:
+  caja:
+    codigo_sugerido: "PENDIENTE_CONTADOR"
+  bancos:
+    codigo_sugerido: "PENDIENTE_CONTADOR"
+  cuentas_por_cobrar:
+    codigo_sugerido: "PENDIENTE_CONTADOR"
+  inventarios:
+    codigo_sugerido: "PENDIENTE_CONTADOR"
+
+pasivos:
+  cuentas_por_pagar:
+    codigo_sugerido: "PENDIENTE_CONTADOR"
+  impuestos_por_pagar:
+    codigo_sugerido: "PENDIENTE_CONTADOR"
+
+ingresos:
+  venta_repuestos:
+    codigo_sugerido: "PENDIENTE_CONTADOR"
+  servicios_tecnicos:
+    codigo_sugerido: "PENDIENTE_CONTADOR"
+
+costos:
+  costo_mercancia_vendida:
+    codigo_sugerido: "PENDIENTE_CONTADOR"
+
+gastos:
+  arrendamiento:
+    codigo_sugerido: "PENDIENTE_CONTADOR"
+  servicios_publicos:
+    codigo_sugerido: "PENDIENTE_CONTADOR"
+  papeleria:
+    codigo_sugerido: "PENDIENTE_CONTADOR"
+  transporte:
+    codigo_sugerido: "PENDIENTE_CONTADOR"

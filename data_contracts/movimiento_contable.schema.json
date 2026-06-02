@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Movimiento Contable",
+  "type": "object",
+  "required": [
+    "company_id",
+    "period",
+    "entry_date",
+    "lines"
+  ],
+  "properties": {
+    "company_id": {
+      "type": "string"
+    },
+    "period": {
+      "type": "string"
+    },
+    "entry_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "source_type": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "lines": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "account_code",
+          "debit",
+          "credit"
+        ],
+        "properties": {
+          "account_code": {
+            "type": "string"
+          },
+          "third_party_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "debit": {
+            "type": "string",
+            "description": "Decimal as string"
+          },
+          "credit": {
+            "type": "string",
+            "description": "Decimal as string"
+          },
+          "description": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
